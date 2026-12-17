@@ -13,3 +13,7 @@ Les versions candidates sont en cours de tests sur appareil réel. La sélection
 La portabilité des notes, la maîtrise des autorisations et la fiabilité de la capture sont centrales.
 
 Vitrine documentaire uniquement. [État](STATUS.md) · [Feuille de route](ROADMAP.md).
+
+## Recherche et conception (FR)
+
+[Capture locale et portabilité des connaissances](research/capture-locale-et-portabilite.md)
