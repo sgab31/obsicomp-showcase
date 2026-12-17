@@ -17,3 +17,5 @@ Personal notes should remain portable and under the user's control. Offline oper
 
 ## About this repository
 This is a public documentation showcase. It does not contain the private implementation or a runnable release. See [status](STATUS.md) and [roadmap](ROADMAP.md).
+
+[Demonstration and verification / Démonstration et vérification](DEMONSTRATION.md)
