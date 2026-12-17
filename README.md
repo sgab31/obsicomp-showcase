@@ -1,5 +1,7 @@
 # ObsiComp
 
+[Français](README.fr.md) · [Architecture](ARCHITECTURE.md) · [Portfolio](https://github.com/sgab31)
+
 **Local-first mobile knowledge capture**
 
 ObsiComp is an Android companion for an Obsidian-based personal knowledge workflow. It explores fast capture without unnecessary cloud dependencies.
