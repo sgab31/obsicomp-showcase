@@ -23,3 +23,7 @@ This is a public documentation showcase. It does not contain the private impleme
 ## Recherche et conception (FR)
 
 [Capture locale et portabilité des connaissances](research/capture-locale-et-portabilite.md)
+
+## Support and contribute
+
+You can contribute feedback, ideas or code. To explore other ways to support my independent work, visit [the contribution page](https://stephan-gabrielli.fr/contribuer/).
