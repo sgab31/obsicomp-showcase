@@ -17,3 +17,7 @@ Vitrine documentaire uniquement. [État](STATUS.md) · [Feuille de route](ROADMA
 ## Recherche et conception (FR)
 
 [Capture locale et portabilité des connaissances](research/capture-locale-et-portabilite.md)
+
+## Soutenir et contribuer
+
+Vos retours, idées et contributions au code sont bienvenus. Pour découvrir les autres façons de soutenir mon travail indépendant, consultez [la page de contribution](https://stephan-gabrielli.fr/contribuer/).
